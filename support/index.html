@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Support &amp; FAQ — TempoLoop</title>
+  <meta name="description" content="TempoLoop support, troubleshooting, AirPlay Clean Feed setup, Bluetooth remote guide, and subscription help." />
+  <meta name="theme-color" content="#000000" />
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand mono" href="../">
+        <span class="brand-dot" aria-hidden="true"></span>
+        TempoLoop
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="../">Overview</a>
+        <a href="../privacy/">Privacy</a>
+        <a href="../terms/">Terms</a>
+        <a href="./" class="active">Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <p class="eyebrow mono">HELP &amp; SETUP</p>
+    <h1>Support &amp; FAQ</h1>
+    <p class="lead">
+      Quick setup guides for live video delay, TV casting, remotes, classrooms, and subscriptions.
+    </p>
+
+    <section>
+      <details open>
+        <summary>How does Live Video Delay run for an hour without filling storage?</summary>
+        <p>
+          TempoLoop buffers compressed video frames inside a circular hardware VideoToolbox ring buffer in RAM.
+          Frames older than your selected delay window are automatically recycled — <strong>0 MB</strong> is saved to disk until you explicitly tap <strong>Save Clip</strong>.
+        </p>
+      </details>
+
+      <details>
+        <summary>How do I project a Clean Feed to a TV or gym projector?</summary>
+        <p>
+          Connect your iPhone or iPad to an Apple TV via <strong>AirPlay</strong> (Screen Mirroring) or plug in a <strong>USB-C to HDMI</strong> adapter.
+          TempoLoop automatically detects the external display and projects a clean, full-screen delayed feed with zero buttons or UI overlays while keeping all controls on your device.
+        </p>
+      </details>
+
+      <details>
+        <summary>Can I use a Bluetooth shutter remote or Apple Watch?</summary>
+        <p>
+          Yes. Pair any standard Bluetooth camera shutter remote in iOS Bluetooth Settings — pressing the shutter button saves the last clip hands-free from across the range or gym.
+          On Apple Watch, open the TempoLoop Watch companion to turn the Digital Crown to adjust delay, pause playback, or save clips remotely.
+        </p>
+      </details>
+
+      <details>
+        <summary>How do I use TempoLoop for school PE classes (GDPR / DSGVO)?</summary>
+        <p>
+          Open <strong>Settings → Classroom &amp; Kiosk</strong> and enable <strong>GDPR Ephemeral Class Mode</strong>. This hides the Save Clip action so zero student recordings are stored.
+          Combine with <strong>Kiosk Lock</strong> (hold 3s or Face ID to unlock) so students cannot change settings on a shared iPad station.
+        </p>
+      </details>
+
+      <details>
+        <summary>How do I restore purchases, manage, or cancel a subscription?</summary>
+        <p>
+          To restore a previous purchase or Lifetime unlock, open <strong>Settings → Restore Purchases</strong> (or tap <strong>Restore Purchases</strong> at the bottom of the upgrade screen).
+          To manage or cancel a free trial or subscription, open <strong>iOS Settings → your Apple Account → Subscriptions → TempoLoop</strong>.
+        </p>
+      </details>
+
+      <details>
+        <summary>Why did the frame rate step down during a long outdoor session?</summary>
+        <p>
+          TempoLoop includes an automatic thermal safety governor. If your iPhone gets hot in direct sunlight at 240 FPS, TempoLoop gently steps down the frame rate to keep your live delay running without crashing or overheating.
+        </p>
+      </details>
+    </section>
+
+    <section>
+      <h2>Still need help?</h2>
+      <p>
+        Report a bug, request a feature, or ask a question directly on our support tracker. Please include your iPhone/iPad model and iOS version so we can help quickly.
+      </p>
+      <div class="cta-row">
+        <a class="btn-primary" href="https://github.com/thangdaoz/tempoloop/issues/new" rel="noopener noreferrer">Open Support Ticket</a>
+        <a class="btn-ghost" href="../privacy/">Privacy Policy</a>
+        <a class="btn-ghost" href="../terms/">Terms of Use</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span class="mono">© 2026 TempoLoop · Video Stays On-Device</span>
+      <div class="footer-links">
+        <a href="../">Overview</a>
+        <a href="../privacy/">Privacy Policy</a>
+        <a href="../terms/">Terms of Use</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

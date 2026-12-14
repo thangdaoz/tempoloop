@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — TempoLoop</title>
+  <meta name="description" content="TempoLoop Privacy Policy & GDPR / DSGVO compliance statement. 100% on-device video processing, zero tracking, zero cloud uploads." />
+  <meta name="theme-color" content="#000000" />
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand mono" href="../">
+        <span class="brand-dot" aria-hidden="true"></span>
+        TempoLoop
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="../">Overview</a>
+        <a href="./" class="active">Privacy</a>
+        <a href="../terms/">Terms</a>
+        <a href="../support/">Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <p class="status-pill mono">DATA NOT COLLECTED · 100% ON-DEVICE</p>
+    <h1>Privacy Policy</h1>
+    <p class="meta-line mono">Effective Date: December 14, 2026 · App: TempoLoop (iOS / iPadOS / watchOS)</p>
+
+    <section>
+      <h2>1. Summary</h2>
+      <p>
+        TempoLoop is engineered from the ground up as a <strong>100% offline, on-device optical training instrument</strong>.
+        We do <strong>not</strong> collect, store, transmit, sell, or share any personal data, biometric data, analytics, or video recordings.
+      </p>
+      <ul>
+        <li><strong>No user accounts or logins required.</strong></li>
+        <li><strong>No cloud servers or video uploads.</strong> All video buffering, playback, drawings, and exports happen exclusively on your iPhone or iPad.</li>
+        <li><strong>No third-party analytics, crash-tracking SDKs, or advertising networks.</strong></li>
+        <li><strong>Zero cross-app tracking</strong> (<code>NSPrivacyTracking = false</code>).</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>2. Device Permissions &amp; How They Are Used</h2>
+      <div class="spec-list">
+        <div class="spec-row">
+          <span class="spec-key mono">Camera</span>
+          <span class="spec-val">Used solely to capture the live video delay loop in local RAM.</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-key mono">Microphone (Optional)</span>
+          <span class="spec-val">Used only when you explicitly enable clip audio or record a coaching voiceover.</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-key mono">Photo Library (Optional)</span>
+          <span class="spec-val">Used only when you tap Save to Photos, Export, or Import a reference clip.</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-key mono">Face ID / Passcode (Optional)</span>
+          <span class="spec-val">Handled solely by Apple's LocalAuthentication framework for Classroom Kiosk Unlock. TempoLoop never accesses biometric data.</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-key mono">Notifications (Optional)</span>
+          <span class="spec-val">Used only for local on-device reminders (such as an optional free-trial reminder) if you opt in.</span>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>3. Temporary Video Buffer &amp; Storage</h2>
+      <p>
+        During live delay sessions, TempoLoop continuously overwrites a hardware-compressed circular ring buffer in local device memory.
+        Unselected frames are automatically discarded and never written to permanent storage unless you explicitly press <strong>Save Clip</strong>.
+        You can delete saved clips or clear temporary cache at any time inside the app or by uninstalling TempoLoop.
+      </p>
+    </section>
+
+    <section>
+      <h2>4. Purchases &amp; Subscriptions</h2>
+      <p>
+        All free trials, subscriptions, and one-time Lifetime purchases are processed directly by <strong>Apple via the App Store (StoreKit 2)</strong>.
+        TempoLoop does not receive, process, or store your name, billing address, Apple ID, or payment card details.
+        Subscription status is verified locally on your device using Apple's cryptographically signed StoreKit transactions.
+      </p>
+    </section>
+
+    <section>
+      <h2>5. Schools, PE Classes &amp; GDPR / DSGVO Compliance</h2>
+      <p>
+        TempoLoop is designed to meet strict European Union GDPR (Art. 5 data minimization) and German school sports privacy requirements (<strong>DSGVO / Schulsport</strong>):
+      </p>
+      <ul>
+        <li><strong>GDPR Ephemeral Class Mode:</strong> Teachers can enable Ephemeral Class Mode in Settings (and lock the screen with Classroom Kiosk Lock) so Save Clip is disabled and <strong>zero student recordings</strong> are stored on the device.</li>
+        <li><strong>Offline Operation:</strong> The app requires no internet connection during lessons and transmits zero personal data outside the classroom.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>6. Children's Privacy</h2>
+      <p>
+        Because TempoLoop collects no personal information from anyone, it does not knowingly collect personal data from children under 13 (COPPA) or under 16 in the EEA (GDPR-K).
+      </p>
+    </section>
+
+    <section>
+      <h2>7. Changes &amp; Contact</h2>
+      <p>
+        If we ever update this Privacy Policy, the revised version and effective date will be posted on this page.
+        For any privacy questions or school compliance documentation requests, please reach out via our
+        <a href="../support/">Support page</a> or open an inquiry at
+        <a href="https://github.com/thangdaoz/tempoloop/issues" rel="noopener noreferrer">github.com/thangdaoz/tempoloop/issues</a>.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span class="mono">© 2026 TempoLoop · Video Stays On-Device</span>
+      <div class="footer-links">
+        <a href="../">Overview</a>
+        <a href="../terms/">Terms of Use</a>
+        <a href="../support/">Support</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
